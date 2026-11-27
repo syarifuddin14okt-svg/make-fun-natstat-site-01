@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NusaStat — National Statistics of Indonesia</title>
+<meta name="description" content="Population, economy, trade and provinces of Indonesia — real figures from BPS, presented plainly.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a423c'/%3E%3Cpath d='M16 7l7 9-7 9-7-9z' fill='%23d98a1f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">◈</span>
+      <span class="brand-name">NusaStat</span>
+      <span class="brand-sub">Indonesia in numbers</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#/" data-nav="home">Overview</a>
+      <a href="#/population" data-nav="population">Population</a>
+      <a href="#/economy" data-nav="economy">Economy</a>
+      <a href="#/provinces" data-nav="provinces">Provinces</a>
+      <a href="#/about" data-nav="about">About the data</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap" aria-live="polite"></main>
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>NusaStat</strong> — an independent presentation of Indonesia's national statistics.
+    Figures: Badan Pusat Statistik (BPS), Bank Indonesia and UNDP, as labelled on each chart.
+    Provincial populations are 2024 mid-year estimates, rounded to 0.1&nbsp;million.</p>
+    <p class="fine">Built as a static site: no account, no tracking, no network request.
+    Works offline from its own files, on desktop and on a phone. Last updated November 2026.</p>
+  </div>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
